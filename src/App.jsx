@@ -25,7 +25,7 @@ function App() {
   const [saved, dispatch] = useReducer(savedReducer, [])
 
   return (
-    <div>
+    <>
       <NavBar savedCount={saved.length} />
 
       <Routes>
@@ -41,7 +41,7 @@ function App() {
           element={<SavedPage saved={saved} dispatch={dispatch} />}
         />
       </Routes>
-    </div>
+    </>
   )
 }
 
